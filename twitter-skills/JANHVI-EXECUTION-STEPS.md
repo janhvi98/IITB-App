@@ -62,7 +62,7 @@ cat /home/user/workspace/twitter-skills/02-thread-creation/reply-maker--SKILL.md
 | Follows/day | 20 | 30–35 | 50 | 75 |
 | Unfollows/day | 0 | 10 | 20 | 30 |
 | Likes/day | 20 | 35 | 50 | 75 |
-| Replies/day | 5–8 manual | 8–12 | 15 | 20 |
+| Replies/day | 10 | 20 | 35 | 50 |
 | Delay (if automated) | 40–60s random | 35–50s | 25–45s | 15–30s |
 | Duplicate content | NEVER | NEVER | NEVER | NEVER |
 
@@ -211,15 +211,16 @@ Same structure. Add a new search: find the people who've been replying to Janhvi
 
 Add: follow people who engage with the viral threads (Step 11). Anyone who retweets or replies to Janhvi's best posts is a warm lead — follow them.
 
-### Daily 15-min engagement block (separate from following)
+### Daily engagement block (separate from following)
 
-| Time | Time spent | Action |
-|------|-----------|--------|
-| 9am | 5 min | Scan feed, like 3–5 posts from people you follow |
-| 1pm | 5 min | Find one conversation to drop a reply into |
-| 6pm | 5 min | Reply to anyone who replied to your own posts |
+See Step 8 for the full reply ramp (10/day → 50/day). The engagement block below runs alongside the reply sessions.
 
-One substantive reply per day minimum. That one reply matters more than following 20 people. The algorithm weights replies into conversations significantly higher than passive likes.
+| Time | Action |
+|------|--------|
+| 9am | Like 3–5 posts from your feed while doing the morning reply session |
+| 6pm | Reply to anyone who replied to your own posts — always, same day |
+
+Reply into conversations, not just at individual posts. The algorithm weights participation in active threads significantly higher than replies to static posts.
 
 ### What good content looks like (for liking / replying)
 
@@ -262,25 +263,66 @@ Write it Sunday. Sleep on it. Post Monday morning. Reply to every comment for th
 
 ---
 
-## Step 8 — The Reply Habit (Daily, 15 min)
+## Step 8 — The Reply Habit (Daily)
 
-Set a daily 15-minute block. Open Twitter. Find conversations happening around:
-- "voice AI" / "AI agent" / "LLM testing" / "AI QA"
-- "Vapi" / "Bland AI" / "Retell" / "ElevenLabs"
-- IIT Bombay / Indian founders in SF
+Replies are the highest-leverage activity on X. They get you in front of audiences you don't have yet. The ramp below is deliberate — start slow so the account doesn't get flagged, build to 50/day by month 3.
 
-Reply to 5–8 posts. Use this skill to help write replies:
-```bash
-cat /home/user/workspace/twitter-skills/02-thread-creation/reply-maker--SKILL.md
+### Reply ramp schedule
+
+| Phase | Replies/day | Sessions | Time/day |
+|-------|------------|----------|----------|
+| Week 1–2 | 10 | 2 sessions of 5 | ~20 min |
+| Week 3–4 | 20 | 2 sessions of 10 | ~35 min |
+| Month 2 | 35 | 3 sessions | ~45 min |
+| Month 3+ | 50 | 3 sessions | ~60 min |
+
+### Session structure
+
+**Week 1–2 (2 sessions):**
+```
+9am  — 5 replies to voice AI / AI infra conversations
+6pm  — 5 replies to own post engagement + IIT/India accounts
 ```
 
-Reply quality checklist — does it:
+**Week 3–4 (2 sessions):**
+```
+9am  — 10 replies (voice AI, evals, YC accounts)
+6pm  — 10 replies (own engagement, IIT alumni, India builders)
+```
+
+**Month 2+ (3 sessions):**
+```
+9am  — 12–15 replies (voice AI / AI infra conversations)
+1pm  — 10–12 replies (YC founders, trending AI topics)
+6pm  — 10–12 replies (own engagement + IIT/India)
+```
+
+### Where to find conversations to reply to
+
+```
+"voice AI" lang:en min_faves:5 (Latest tab)
+"AI agent" "production" lang:en
+"LLM eval" lang:en
+"Vapi" filter:replies
+"voice agent" "failure" lang:en
+```
+
+Look at the reply chains, not just original posts. The best spots to add value are threads where a conversation is already happening.
+
+### Reply quality checklist
+
+Before posting, does it:
 - [ ] Add something the original post didn't say?
-- [ ] Use a specific data point or example from Cekura?
-- [ ] Sound like a human wrote it (not a tool)?
+- [ ] Use a specific data point or example from Cekura's experience?
+- [ ] Sound like a human wrote it?
 - [ ] Avoid being a pitch for Cekura?
 
 If yes to all 4 — post it.
+
+Use this skill for help writing replies:
+```bash
+cat /home/user/workspace/twitter-skills/02-thread-creation/reply-maker--SKILL.md
+```
 
 ---
 
