@@ -284,6 +284,27 @@ If yes to all 4 — post it.
 
 ---
 
+## Step 8A — Monthly Follow Cleanup (First of Every Month, 20 min)
+
+The follow list needs to stay clean. Inactive people, brand accounts that slipped through, and people who pivoted to posting product launches — remove them.
+
+**Reference file:** `JANHVI-TARGET-ACCOUNTS.md` — this is the source of truth for who to follow and who to keep.
+
+**Process:**
+1. Open `JANHVI-TARGET-ACCOUNTS.md` — go through every FOLLOWING entry
+2. Visit each profile: still posting real content? Still a person, not a brand? Mark dead accounts and brand-pivots as REMOVE
+3. Unfollow the REMOVE list — max 30/day, spread across 2 days if needed
+4. Run the refresh searches listed in each category of the accounts file
+5. Add 10–15 new WATCH candidates per category
+6. Follow the best immediately, watch the rest for 2 weeks
+7. Update the "Last cleanup" date in `JANHVI-TARGET-ACCOUNTS.md`
+
+**Goal:** Remove at least as many as you add each month. Keep the follow/follower ratio healthy.
+
+When xmcp is live: Claude can run the searches automatically, pull post frequency data for each candidate, and surface a shortlist for approval. You approve, Claude follows. No bulk auto-following.
+
+---
+
 ## Step 9 — Weekly Check (Every Friday, 10 min)
 
 - [ ] Run shadowban check on @janhiri
@@ -414,3 +435,4 @@ The @janhiri account will grow faster than a brand account because personal acco
 | Scrape profiles / discovery | `03-research-scraping/x-twitter-scraper-davepoon--SKILL.md` |
 | X search + profile research | `03-research-scraping/x-research-skill-rohun--SKILL.md` |
 | Post directly via API | `xmcp/server.py` (needs .env with API keys) |
+| Target accounts + monthly cleanup | `twitter-skills/JANHVI-TARGET-ACCOUNTS.md` |
