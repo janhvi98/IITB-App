@@ -56,16 +56,17 @@ cat /home/user/workspace/twitter-skills/02-thread-creation/reply-maker--SKILL.md
 
 ## Step 3 — Safety Limits (Non-negotiable)
 
-| Action | Week 1–2 | Month 2 | Hard Max |
-|--------|----------|---------|----------|
-| Posts/day | 1 | 1–2 | 3 |
-| Follows/day | 20 | 50 | 100 |
-| Likes/day | 20 | 40 | 80 |
-| Replies/day | 5–8 (manual) | 10–15 | 20 |
-| Delay (if automated) | 40–60s random | 25–45s | 15–30s |
-| Duplicate content | NEVER | NEVER | NEVER |
+| Action | Week 1–2 | Week 3–4 | Month 2 | Month 3+ |
+|--------|----------|----------|---------|----------|
+| Posts/day | 1 | 1 | 1–2 | 2–3 |
+| Follows/day | 20 | 30–35 | 50 | 75 |
+| Unfollows/day | 0 | 10 | 20 | 30 |
+| Likes/day | 20 | 35 | 50 | 75 |
+| Replies/day | 5–8 manual | 8–12 | 15 | 20 |
+| Delay (if automated) | 40–60s random | 35–50s | 25–45s | 15–30s |
+| Duplicate content | NEVER | NEVER | NEVER | NEVER |
 
-Personal accounts get flagged faster than brand accounts. Keep it human.
+Never follow more than you unfollow over time. X watches the follow/follower ratio and flags accounts that follow aggressively without reciprocation. Personal accounts get flagged faster than brand accounts. Keep it human.
 
 ---
 
@@ -116,6 +117,8 @@ IIT alumni: IITB people in SF/NY/Bangalore building in tech
 India tech: Indian founders building in AI, Bangalore startup scene
 ```
 
+See Step 6A for full following schedule, search queries, and red flags.
+
 **Afternoon (30 min):**
 - [ ] Find 5 posts from the target accounts above
 - [ ] Write and post 5 substantive replies — add something specific from Cekura's experience
@@ -128,15 +131,114 @@ Each day (takes ~45 min total):
 
 **Morning (20 min):**
 - Post one piece of content from the backlog (use Typefully schedule)
-- Follow 15–20 new relevant accounts
+- Follow 15–20 new relevant accounts (see Step 6A)
 
 **Afternoon (25 min):**
 - Reply to 5–8 posts from target accounts
-- Like and retweet 3–5 posts from IIT alumni / YC founders
+- Like 3–5 posts from IIT alumni / YC founders
 
 **Do NOT:**
 - Post more than once a day this week
 - Use any automation this week — 100% manual
+
+---
+
+## Step 6A — Developer Follow Schedule (Ongoing)
+
+### Who to follow — real people only
+
+Target: individual engineers and builders, not company accounts. Not product launches. Not reposts with no added comment.
+
+**Categories (in priority order):**
+
+1. **Voice AI engineers** — people actually building with Vapi, Bland AI, Retell, ElevenLabs. Find them in the replies, not the original posts.
+2. **AI infra / evals engineers** — people posting about LLM testing, agent reliability, CI/CD for AI, evaluation frameworks
+3. **YC S24/W25 founders** — building AI products, active posters
+4. **IIT alumni in SF/Bangalore** — active on X, not just LinkedIn cross-posters
+5. **India AI builders** — Bangalore/Mumbai/Delhi engineers in AI who have real opinions
+
+**Search queries to run (X search, People filter):**
+
+```
+"voice agent" lang:en -filter:links min_faves:5
+"Vapi" filter:replies lang:en
+"LLM eval" lang:en min_faves:10
+"AI agent" "production" lang:en
+"voice AI" "failure" lang:en
+"AI QA" lang:en
+"agent reliability" lang:en
+"IIT Bombay" "AI" lang:en
+```
+
+Run these in X search, switch to "People" or "Latest" tab, and look at who's replying — that's where the real builders are.
+
+**Red flags — skip immediately:**
+- Display name has 3+ emojis (🚀🔥💡 types)
+- Posts are 80%+ retweets
+- Bio lists 4+ roles (founder / CEO / investor / advisor / speaker)
+- Posts are product announcements with no personal opinion
+- Under 50 tweets total
+- Follows 5,000+ but only followed by 300
+
+**Green flags — good follow:**
+- Posts about specific failures or mistakes
+- Replies to others with real opinions
+- Shares data or numbers (not vibes)
+- Has been posting consistently for 6+ months
+- Gets replies from other technical people
+
+### Session schedule — Week 1–2 (20 follows/day, 3 sessions)
+
+| Time (IST) | Follows | Category focus |
+|-----------|---------|----------------|
+| 9am | 7 | Voice AI engineers (Vapi / Bland / Retell ecosystem) |
+| 1pm | 7 | AI infra / evals / LLM testing people |
+| 6pm | 6 | IIT alumni + India AI builders |
+
+### Session schedule — Week 3–4 (30–35 follows/day, 3 sessions)
+
+| Time (IST) | Follows | Category focus |
+|-----------|---------|----------------|
+| 8am | 10–12 | Voice AI engineers |
+| 2pm | 10–12 | AI infra / YC founders |
+| 8pm | 10–11 | IIT alumni / India AI |
+
+### Session schedule — Month 2 (50 follows/day, 3 sessions)
+
+Same structure. Add a new search: find the people who've been replying to Janhvi's own posts and follow them back if they match the green flags above.
+
+### Session schedule — Month 3+ (75 follows/day)
+
+Add: follow people who engage with the viral threads (Step 11). Anyone who retweets or replies to Janhvi's best posts is a warm lead — follow them.
+
+### Daily 15-min engagement block (separate from following)
+
+| Time | Time spent | Action |
+|------|-----------|--------|
+| 9am | 5 min | Scan feed, like 3–5 posts from people you follow |
+| 1pm | 5 min | Find one conversation to drop a reply into |
+| 6pm | 5 min | Reply to anyone who replied to your own posts |
+
+One substantive reply per day minimum. That one reply matters more than following 20 people. The algorithm weights replies into conversations significantly higher than passive likes.
+
+### What good content looks like (for liking / replying)
+
+**Engage with:**
+- Someone sharing a real failure or mistake
+- A technical thread with actual numbers or data
+- A hot take that's controversial but grounded
+- A reply chain where smart people are disagreeing productively
+
+**Skip:**
+- Company announcement posts ("We're thrilled to announce...")
+- Product launch threads (press release tone)
+- Generic advice threads ("10 things I learned building a startup")
+- Retweets with no added comment
+- Anything that reads like it was written by ChatGPT
+
+### When xmcp is live
+
+Once the X API is connected, this follow research can be automated — Claude runs the searches, surfaces a shortlist of candidates matching the green flags, and queues them for you to approve before any follow happens. Keeps the pace human, cuts your manual search time to near zero.
 
 ---
 
@@ -309,3 +411,6 @@ The @janhiri account will grow faster than a brand account because personal acco
 | Shadowban check | `07-safety-protection/shadowban-scanner--README.md` |
 | Pull analytics | `04-analytics-community/x-daily-analytics.md` |
 | Monitor keywords/convos | `03-research-scraping/x-skill-composio--SKILL.md` |
+| Scrape profiles / discovery | `03-research-scraping/x-twitter-scraper-davepoon--SKILL.md` |
+| X search + profile research | `03-research-scraping/x-research-skill-rohun--SKILL.md` |
+| Post directly via API | `xmcp/server.py` (needs .env with API keys) |
